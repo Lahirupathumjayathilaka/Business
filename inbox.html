@@ -1,0 +1,582 @@
+
+html_content = '''<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PaperCraft Studio — Customized Designs for Smart Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- ========================
+         STICKY NAVIGATION
+         ======================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <i class="fas fa-layer-group"></i>
+                <span>PaperCraft</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#order" class="nav-link nav-cta">Order Now</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========================
+         HERO SECTION
+         ======================== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-shape shape-1"></div>
+            <div class="hero-shape shape-2"></div>
+            <div class="hero-shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <i class="fas fa-sparkles"></i>
+                <span>Premium Paper Design Studio</span>
+            </div>
+            <h1 class="hero-title reveal-up">
+                <span class="title-line">Customized Designs</span>
+                <span class="title-line accent">for Smart Learning</span>
+            </h1>
+            <p class="hero-subtitle reveal-up">
+                We craft beautiful, professional paper designs tailored for tuition teachers, students, and personal brands. 
+                From question papers to social media graphics — designed by experts, delivered with care.
+            </p>
+            <div class="hero-cta reveal-up">
+                <a href="#order" class="btn btn-primary">
+                    <i class="fas fa-paper-plane"></i>
+                    Order Now
+                </a>
+                <a href="#services" class="btn btn-outline">
+                    <i class="fas fa-list"></i>
+                    Our Services
+                </a>
+            </div>
+            <div class="hero-stats reveal-up">
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Designs Created</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">200+</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Satisfaction</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about" class="scroll-indicator">
+                <span>Scroll</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ========================
+         ABOUT SECTION
+         ======================== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual reveal-left">
+                    <div class="about-image-wrapper">
+                        <div class="about-image">
+                            <div class="about-icon-main">
+                                <i class="fas fa-pen-ruler"></i>
+                            </div>
+                        </div>
+                        <div class="about-floating-card card-1">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Personalized Team</span>
+                        </div>
+                        <div class="about-floating-card card-2">
+                            <i class="fas fa-bolt"></i>
+                            <span>Fast Delivery</span>
+                        </div>
+                        <div class="about-floating-card card-3">
+                            <i class="fas fa-heart"></i>
+                            <span>Loved by Teachers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">Crafting Excellence,<br><span class="highlight">One Paper at a Time</span></h2>
+                    <p class="about-text">
+                        PaperCraft Studio is your trusted partner for all paper design needs. We specialize in creating 
+                        customized, visually stunning designs that make learning materials engaging and professional.
+                    </p>
+                    <p class="about-text">
+                        Whether you're a tuition teacher preparing exam papers, a student working on assignments, 
+                        or a brand building your online presence — our <strong>dedicated personalized team</strong> 
+                        ensures every design reflects your unique style and requirements.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Personalized Team</h4>
+                                <p>Each order handled by a dedicated designer who understands your needs</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Social Media Orders</h4>
+                                <p>Easy ordering through WhatsApp and social platforms</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Custom Designs</h4>
+                                <p>Every design is unique and tailored to your specifications</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================
+         SERVICES SECTION
+         ======================== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">What We Offer</span>
+                <h2 class="section-title">Our <span class="highlight">Services</span></h2>
+                <p class="section-subtitle">Professional design solutions for every educational and branding need</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal-up" data-delay="0">
+                    <div class="service-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Tuition Paper Design</h3>
+                    <p>Custom question papers, model papers, and worksheets designed specifically for tuition classes with professional formatting.</p>
+                    <div class="service-tags">
+                        <span>Question Papers</span>
+                        <span>Worksheets</span>
+                    </div>
+                </div>
+                <div class="service-card reveal-up" data-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Assignments & Notes</h3>
+                    <p>Beautifully formatted assignments and study notes that help students learn better and teachers teach smarter.</p>
+                    <div class="service-tags">
+                        <span>Assignments</span>
+                        <span>Notes</span>
+                    </div>
+                </div>
+                <div class="service-card reveal-up" data-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-hashtag"></i>
+                    </div>
+                    <h3>Social Media Designs</h3>
+                    <p>Eye-catching social media posts, banners, and graphics to boost your online presence and engagement.</p>
+                    <div class="service-tags">
+                        <span>Posts</span>
+                        <span>Banners</span>
+                    </div>
+                </div>
+                <div class="service-card reveal-up" data-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certificates & Posters</h3>
+                    <p>Elegant certificates for achievements and professional posters for events, promotions, and announcements.</p>
+                    <div class="service-tags">
+                        <span>Certificates</span>
+                        <span>Posters</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================
+         ORDER SYSTEM SECTION
+         ======================== -->
+    <section class="order-section" id="order">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Smart Order</span>
+                <h2 class="section-title">Place Your <span class="highlight">Order</span></h2>
+                <p class="section-subtitle">Fill in the details below and we'll get started on your design right away</p>
+            </div>
+
+            <div class="order-card reveal-up">
+                <!-- Progress Bar -->
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-steps">
+                        <div class="step-indicator active" data-step="1">
+                            <div class="step-circle">1</div>
+                            <span class="step-label">Customer</span>
+                        </div>
+                        <div class="step-indicator" data-step="2">
+                            <div class="step-circle">2</div>
+                            <span class="step-label">Purpose</span>
+                        </div>
+                        <div class="step-indicator" data-step="3">
+                            <div class="step-circle">3</div>
+                            <span class="step-label">Details</span>
+                        </div>
+                        <div class="step-indicator" data-step="4">
+                            <div class="step-circle">4</div>
+                            <span class="step-label">Review</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Form -->
+                <form class="order-form" id="orderForm" novalidate>
+                    
+                    <!-- STEP 1: Customer Type -->
+                    <div class="form-step active" data-step="1">
+                        <h3 class="step-title">Who are you ordering for?</h3>
+                        <p class="step-desc">Select your customer type to personalize your experience</p>
+                        <div class="option-grid">
+                            <label class="option-card" data-value="teacher">
+                                <input type="radio" name="customerType" value="teacher" required>
+                                <div class="option-content">
+                                    <div class="option-icon">
+                                        <i class="fas fa-chalkboard-user"></i>
+                                    </div>
+                                    <h4>Tuition Teacher</h4>
+                                    <p>Custom papers, worksheets & notes for your classes</p>
+                                </div>
+                                <div class="option-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </label>
+                            <label class="option-card" data-value="student">
+                                <input type="radio" name="customerType" value="student" required>
+                                <div class="option-content">
+                                    <div class="option-icon">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </div>
+                                    <h4>Student</h4>
+                                    <p>Assignments, notes & project designs</p>
+                                </div>
+                                <div class="option-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </label>
+                            <label class="option-card" data-value="brand">
+                                <input type="radio" name="customerType" value="brand" required>
+                                <div class="option-content">
+                                    <div class="option-icon">
+                                        <i class="fas fa-briefcase"></i>
+                                    </div>
+                                    <h4>Personal Brand</h4>
+                                    <p>Social media posts, posters & certificates</p>
+                                </div>
+                                <div class="option-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="form-error" id="error-step1">Please select a customer type to continue.</div>
+                        <div class="form-nav">
+                            <button type="button" class="btn btn-next" id="next1">
+                                Next Step <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- STEP 2: Purpose -->
+                    <div class="form-step" data-step="2">
+                        <h3 class="step-title">What do you need?</h3>
+                        <p class="step-desc">Choose the type of design you want us to create</p>
+                        <div class="option-grid" id="purposeOptions">
+                            <!-- Dynamically populated by JS -->
+                        </div>
+                        <div class="form-error" id="error-step2">Please select a purpose to continue.</div>
+                        <div class="form-nav">
+                            <button type="button" class="btn btn-back" id="back2">
+                                <i class="fas fa-arrow-left"></i> Back
+                            </button>
+                            <button type="button" class="btn btn-next" id="next2">
+                                Next Step <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: Order Details -->
+                    <div class="form-step" data-step="3">
+                        <h3 class="step-title">Tell us the details</h3>
+                        <p class="step-desc">Provide specific information about your design requirements</p>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="subject">Subject <span class="required">*</span></label>
+                                <select id="subject" name="subject" required>
+                                    <option value="" disabled selected>Select Subject</option>
+                                    <option value="Science">Science</option>
+                                    <option value="Maths">Mathematics</option>
+                                    <option value="ICT">ICT</option>
+                                    <option value="English">English</option>
+                                    <option value="Sinhala">Sinhala</option>
+                                    <option value="History">History</option>
+                                    <option value="Geography">Geography</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                                <div class="field-error" id="error-subject">Please select a subject.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="grade">Grade <span class="required">*</span></label>
+                                <select id="grade" name="grade" required>
+                                    <option value="" disabled selected>Select Grade</option>
+                                    <option value="Grade 6">Grade 6</option>
+                                    <option value="Grade 7">Grade 7</option>
+                                    <option value="Grade 8">Grade 8</option>
+                                    <option value="Grade 9">Grade 9</option>
+                                    <option value="Grade 10">Grade 10</option>
+                                    <option value="Grade 11">Grade 11</option>
+                                    <option value="Grade 12">Grade 12</option>
+                                    <option value="Grade 13">Grade 13</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                                <div class="field-error" id="error-grade">Please select a grade.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="term">Term <span class="required">*</span></label>
+                                <select id="term" name="term" required>
+                                    <option value="" disabled selected>Select Term</option>
+                                    <option value="1st Term">1st Term</option>
+                                    <option value="2nd Term">2nd Term</option>
+                                    <option value="3rd Term">3rd Term</option>
+                                    <option value="Not Applicable">Not Applicable</option>
+                                </select>
+                                <div class="field-error" id="error-term">Please select a term.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="paperType">Paper Type <span class="required">*</span></label>
+                                <select id="paperType" name="paperType" required>
+                                    <option value="" disabled selected>Select Paper Type</option>
+                                    <option value="MCQ">MCQ (Multiple Choice)</option>
+                                    <option value="Structured">Structured Essay</option>
+                                    <option value="Full Paper">Full Paper (MCQ + Structured)</option>
+                                    <option value="Worksheet">Worksheet</option>
+                                    <option value="Notes">Notes</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                                <div class="field-error" id="error-paperType">Please select a paper type.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="medium">Medium <span class="required">*</span></label>
+                                <select id="medium" name="medium" required>
+                                    <option value="" disabled selected>Select Medium</option>
+                                    <option value="English">English</option>
+                                    <option value="Sinhala">Sinhala</option>
+                                    <option value="Tamil">Tamil</option>
+                                    <option value="Bilingual">Bilingual</option>
+                                </select>
+                                <div class="field-error" id="error-medium">Please select a medium.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="quantity">Quantity</label>
+                                <select id="quantity" name="quantity">
+                                    <option value="1">1 Design</option>
+                                    <option value="2">2 Designs</option>
+                                    <option value="3">3 Designs</option>
+                                    <option value="5">5 Designs</option>
+                                    <option value="10">10 Designs</option>
+                                    <option value="Custom">Custom Amount</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="instructions">Special Instructions</label>
+                            <textarea id="instructions" name="instructions" rows="4" placeholder="Tell us about any specific requirements, formatting preferences, topics to cover, or anything else we should know..."></textarea>
+                        </div>
+                        <div class="form-error" id="error-step3">Please fill in all required fields.</div>
+                        <div class="form-nav">
+                            <button type="button" class="btn btn-back" id="back3">
+                                <i class="fas fa-arrow-left"></i> Back
+                            </button>
+                            <button type="button" class="btn btn-next" id="next3">
+                                Review Order <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- STEP 4: Review & Submit -->
+                    <div class="form-step" data-step="4">
+                        <h3 class="step-title">Review your order</h3>
+                        <p class="step-desc">Please verify all details before submitting</p>
+                        <div class="review-card">
+                            <div class="review-section">
+                                <div class="review-label">Customer Type</div>
+                                <div class="review-value" id="reviewCustomer">—</div>
+                            </div>
+                            <div class="review-section">
+                                <div class="review-label">Purpose</div>
+                                <div class="review-value" id="reviewPurpose">—</div>
+                            </div>
+                            <div class="review-section">
+                                <div class="review-label">Subject</div>
+                                <div class="review-value" id="reviewSubject">—</div>
+                            </div>
+                            <div class="review-section">
+                                <div class="review-label">Grade</div>
+                                <div class="review-value" id="reviewGrade">—</div>
+                            </div>
+                            <div class="review-section">
+                                <div class="review-label">Term</div>
+                                <div class="review-value" id="reviewTerm">—</div>
+                            </div>
+                            <div class="review-section">
+                                <div class="review-label">Paper Type</div>
+                                <div class="review-value" id="reviewPaperType">—</div>
+                            </div>
+                            <div class="review-section">
+                                <div class="review-label">Medium</div>
+                                <div class="review-value" id="reviewMedium">—</div>
+                            </div>
+                            <div class="review-section">
+                                <div class="review-label">Quantity</div>
+                                <div class="review-value" id="reviewQuantity">—</div>
+                            </div>
+                            <div class="review-section full" id="reviewInstructionsSection">
+                                <div class="review-label">Special Instructions</div>
+                                <div class="review-value instructions" id="reviewInstructions">—</div>
+                            </div>
+                        </div>
+                        <div class="form-nav">
+                            <button type="button" class="btn btn-back" id="back4">
+                                <i class="fas fa-arrow-left"></i> Edit Details
+                            </button>
+                            <button type="submit" class="btn btn-submit" id="submitOrder">
+                                <i class="fab fa-whatsapp"></i>
+                                Send via WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================
+         FOOTER
+         ======================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <i class="fas fa-layer-group"></i>
+                        <span>PaperCraft Studio</span>
+                    </a>
+                    <p>Customized paper designs for smart learning. Crafted with care by our dedicated team.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#order">Place Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Tuition Papers</a></li>
+                        <li><a href="#services">Assignments & Notes</a></li>
+                        <li><a href="#services">Social Media Designs</a></li>
+                        <li><a href="#services">Certificates & Posters</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fab fa-whatsapp"></i> Order via WhatsApp</p>
+                    <p><i class="fab fa-facebook-messenger"></i> Facebook Messenger</p>
+                    <p><i class="fas fa-envelope"></i> papercraft@studio.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PaperCraft Studio. All rights reserved.</p>
+                <p>Crafted with <i class="fas fa-heart"></i> for smart learning</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================
+         FLOATING WHATSAPP BUTTON
+         ======================== -->
+    <a href="https://wa.me/947XXXXXXXX?text=Hi%20PaperCraft%20Studio!%20I%20would%20like%20to%20place%20an%20order." 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+
+    <!-- ========================
+         SUCCESS MODAL
+         ======================== -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-paper-plane"></i>
+            </div>
+            <h3>Order Submitted!</h3>
+            <p>Redirecting you to WhatsApp to complete your order...</p>
+            <div class="modal-loader">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>'''
+
+with open('/mnt/agents/output/index.html', 'w', encoding='utf-8') as f:
+    f.write(html_content)
+
+print("index.html created successfully!")
+print(f"File size: {len(html_content)} characters")
